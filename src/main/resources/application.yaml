@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: late_watch
+  datasource:
+    url: jdbc:postgresql://localhost:5432/Later_watch
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
+  config:
+    import: optional:file:.env[.properties]
